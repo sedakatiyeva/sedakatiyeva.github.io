@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Седа Катиева — Портфолио</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+      background: #0f172a;
+      color: #f8fafc;
+      line-height: 1.6;
+      padding: 24px 16px;
+    }
+    .container {
+      max-width: 760px;
+      margin: 0 auto;
+    }
+    header {
+      background: linear-gradient(135deg, #1e293b, #0f172a);
+      border: 1px solid #334155;
+      border-radius: 16px;
+      padding: 32px 24px;
+      text-align: center;
+      margin-bottom: 24px;
+    }
+    h1 {
+      font-size: 2rem;
+      margin-bottom: 8px;
+      color: #38bdf8;
+    }
+    .subtitle {
+      color: #94a3b8;
+      font-size: 1.05rem;
+    }
+    .card {
+      background: #1e293b;
+      border: 1px solid #334155;
+      border-radius: 14px;
+      padding: 24px;
+      margin-bottom: 20px;
+    }
+    h2 {
+      font-size: 1.25rem;
+      margin-bottom: 12px;
+      color: #e2e8f0;
+      border-bottom: 1px solid #334155;
+      padding-bottom: 8px;
+    }
+    .skills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 10px;
+    }
+    .tag {
+      background: #0f172a;
+      border: 1px solid #38bdf8;
+      color: #38bdf8;
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 0.9rem;
+    }
+    .project {
+      margin-bottom: 14px;
+    }
+    .project:last-child { margin-bottom: 0; }
+    .project h3 {
+      color: #f1f5f9;
+      font-size: 1.05rem;
+    }
+    .project p {
+      color: #94a3b8;
+      font-size: 0.95rem;
+    }
+    footer {
+      text-align: center;
+      color: #64748b;
+      font-size: 0.9rem;
+      margin-top: 28px;
+    }
+    a { color: #38bdf8; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Седа Катиева</h1>
+      <p class="subtitle">Студентка 1 курса · Программная инженерия (группа ПО 2614)</p>
+    </header>
+
+    <section class="card">
+      <h2>Обо мне</h2>
+      <p>Изучаю разработку программного обеспечения, проектирование баз данных и веб-технологии. Создаю учебные и пет-проекты на Python, PostgreSQL и HTML/CSS.</p>
+    </section>
+
+    <section class="card">
+      <h2>Навыки и технологии</h2>
+      <div class="skills">
+        <span class="tag">Python</span>
+        <span class="tag">PostgreSQL / SQL</span>
+        <span class="tag">PyQt / Qt Designer</span>
+        <span class="tag">HTML5 &amp; CSS3</span>
+        <span class="tag">Git &amp; GitHub</span>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Учебные проекты</h2>
+      <div class="project">
+        <h3>CRM-система для управления данными клиентов</h3>
+        <p>Десктопное приложение на Python с подключением к реляционной базе данных PostgreSQL.</p>
+      </div>
+      <div class="project">
+        <h3>Система обработки заявок службы поддержки</h3>
+        <p>Многооконный графический интерфейс на PyQt и Qt Designer с пошаговой навигацией.</p>
+      </div>
+    </section>
+
+    <footer>
+      <p>GitHub: <a href="https://github.com/sedakatiyeva" target="_blank">github.com/sedakatiyeva</a> · 2026</p>
+    </footer>
+  </div>
+</body>
+</html>
