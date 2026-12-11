@@ -3,6 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' https:; object-src 'none'; base-uri 'self'; frame-ancestors 'none';">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
   <title>Седа Катиева — Портфолио</title>
   <style>
     * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -80,6 +82,11 @@
       font-size: 0.9rem;
       margin-top: 28px;
     }
+    .privacy-note {
+      font-size: 0.82rem;
+      color: #475569;
+      margin-top: 8px;
+    }
     a { color: #38bdf8; text-decoration: none; }
     a:hover { text-decoration: underline; }
   </style>
@@ -120,7 +127,8 @@
     </section>
 
     <footer>
-      <p>GitHub: <a href="https://github.com/sedakatiyeva" target="_blank">github.com/sedakatiyeva</a> · 2026</p>
+      <p>GitHub: <a href="https://github.com/sedakatiyeva" target="_blank" rel="noopener noreferrer">github.com/sedakatiyeva</a> · 2026</p>
+      <p class="privacy-note">Политика конфиденциальности: сайт не собирает и не передаёт персональные данные посетителей третьим лицам (Закон РК «О персональных данных и их защите»).</p>
     </footer>
   </div>
 </body>
